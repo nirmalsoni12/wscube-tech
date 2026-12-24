@@ -1,6 +1,7 @@
+/* import google fonts */
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
-/* Element Styles */
+/* element styles here */
 * {
     margin: 0;
     padding: 0;
@@ -8,12 +9,12 @@
     font-family: "Inter", sans-serif;
 }
 
-/* Header */
+/* header style here */
 header {
     width: 100%;
 }
 
-/* Header Container */
+/* header container style here */
 .header-container {
     display: flex;
     justify-content: space-between;
@@ -23,19 +24,19 @@ header {
     margin: auto;
 }
 
-/* Logo */
+/* logo style here */
 .logo {
     margin: 10px 0px;
     width: 180px;
 }
 
-/* Header Actions */
+/* header actions style here */
 .header-actions {
     display: flex;
     gap: 10px;
 }
 
-/* Header Actions Button */
+/* header actions buttons style here */
 .header-actions button {
     padding: 12px 18px;
     border-radius: 8px;
@@ -45,14 +46,14 @@ header {
     gap: 10px;
 }
 
-/* Header Actions Button Nth-Child - Child Element */
+/* header actions first button style here */
 .header-actions button:nth-child(1) {
     color: #27AE60;
     border: 1px solid #27AE60;
     background: #ffff;
 }
 
-/* Header Actions Button Nth-Child - Child Element */
+/* header actions second button style here */
 .header-actions button:nth-child(2) {
     background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
     border: 1px solid;
@@ -60,12 +61,12 @@ header {
     color: white;
 }
 
-/* Section */
+/* section style here */
 section {
     width: 100%;
 }
 
-/* Hero Section */
+/* hero section style here */
 .hero-section{
     max-width: 1170px;
     margin: 30px auto;
@@ -73,7 +74,7 @@ section {
     align-items: center;
 }
 
-/* Hero Content H2 */
+/* hero content heading style here */
 .hero-content h2 {
     font-weight: 700;
     font-size: 52px;
@@ -81,12 +82,12 @@ section {
     position: relative;
 }
 
-/* Hero Content H2 Span */
+/* hero content heading span text style here */
 .hero-content h2 span {
     color: rgba(10, 206, 254, 1);
 }
 
-/* Hero Heading Img */
+/* hero heading img style here */
 .hero-heading img {
     position: absolute;
     bottom: 0px;
@@ -95,7 +96,7 @@ section {
     height: 20px;
 }
 
-/* Hero Heading P */
+/* hero heading paragraph style here */
 .hero-heading p {
     margin-top: 15px;
     font-size: 22px;
@@ -103,14 +104,14 @@ section {
     color: #0A2134;
 }
 
-/* Hero Benefits */
+/* hero benefits style here */
 .hero-benefits {
     display: flex;
     flex-direction: column;
     margin-top: 15px;
 }
 
-/* Hero Benefit Item */
+/* hero benefit item style here */
 .hero-benefit-item {
     display: flex;
     align-items: center;
@@ -118,19 +119,19 @@ section {
     margin-top: 10px;
 }
 
-/* Hero Benefit Item P */
+/* hero benefit item paragraph style here */
 .hero-benefit-item p {
     font-size: 22px;
     line-height: 35px;
     color: #0A2134;
 }
 
-/* Hero Benefits Img */
+/* hero benefits img style here */
 .hero-benefits img {
     width: 22px;
 }
 
-/* Hero Actions */
+/* hero actions style here */
 .hero-actions {
     margin-top: 40px;
     display: flex;
@@ -138,7 +139,7 @@ section {
     border-radius: 8px;
 }
 
-/* Hero Actions Button */
+/* hero actions buttons style here */
 .hero-actions button {
     padding: 16px 35px;
     font-weight: 500;
@@ -152,7 +153,7 @@ section {
 
 }
 
-/* Hero Actions Button Nth-Child - Child Element */
+/* hero actions second button style here */
 .hero-actions button:nth-child(2) {
     color: #0A2134;
     display: flex;
@@ -166,18 +167,18 @@ section {
     transition: color 0.5s linear;
 }
 
-/* Hero Actions Button Nth-Child - Hover State, Child Element */
+/* hero actions second button hover style here */
 .hero-actions button:nth-child(2):hover {
     background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
     color: white;
 }
 
-/* Hero Form Column */
+/* hero form column style here */
 .hero-form-column {
     flex-basis: 50%;
 }
 
-/* Contact Form Wrapper */
+/* contact form wrapper style here */
 .contact-form-wrapper {
     width: 552px;
     height: 552px;
@@ -186,7 +187,7 @@ section {
     position: relative;
 }
 
-/* Contact Form */
+/* contact form style here */
 .contact-form {
     width: 410px;
     height: 491.9px;
@@ -202,13 +203,13 @@ section {
     box-shadow: 0px 1px 3px 0px #1018281A;
 }
 
-/* Contact Form H2 */
+/* contact form heading style here */
 .contact-form h2 {
     text-align: center;
     padding: 20px;
 }
 
-/* Input */
+/* input style here */
 input {
     margin-top: 5px;
     margin-bottom: 20px;
@@ -218,13 +219,13 @@ input {
     
 }
 
-/* Name Email */
+/* personal information input style here */
 #name, #email {
     font-size: 18px;
     border: 1px solid lightgrey;
 }
 
-/* Phone Field */
+/* phone field input style here */
 .phone-field {
     margin-top: 5px;
     display: flex;
@@ -232,7 +233,7 @@ input {
     gap: 0px;
 }
 
-/* Phone */
+/* phone input style here */
 #phone {
     border: 1px solid lightgrey;
     font-size: 18px;
@@ -242,7 +243,7 @@ input {
     margin-bottom: 0;
 }
 
-/* Code */
+/* country code phone input style here */
 #code {
     font-size: 18px;
     height: 49px;
@@ -251,7 +252,7 @@ input {
     border: 1px solid lightgrey;
 }
 
-/* Contact Form Button */
+/* contact form button style here */
 .contact-form button {
     text-align: center;
     margin: 30px auto;
@@ -265,7 +266,7 @@ input {
     box-shadow: 0px 4px 14px 2px #2699FB61;
 }
 
-/* Stats Section */
+/* stats section style here */
 .stats-section {
     margin: 40px auto;
     max-width: 1170px;
@@ -277,58 +278,59 @@ input {
     align-items: center;
 }
 
-/* Stats Section H2 */
+/* stats section heading style here */
 .stats-section h2 {
     font-size: 30px;
     color: #2699FB;
 }
 
-/* Stats Section Div */
+/* stats section div style here */
 .stats-section div {
     display: flex;
     flex-direction: column;
     gap: 8px;
     width: 174px;
+    text-align: center;
 }
 
-/* Stats Section P */
+/* stats section paragraph style here */
 .stats-section p {
     line-height: 24px;
     color: #43505B;
 }
 
-/* Highlights Section */
+/* highlights section style here */
 .highlights-section {
     background: #F7FAFF;
     margin-top: 50px;
     padding: 50px 0px;
 }
 
-/* Course Highlights */
+/* course highlights style here */
 .course-highlights {
     max-width: 1170px;
     margin: auto;
     color: #0A2134;
 }
 
-/* Course Highlights H2 */
+/* course highlights heading style here */
 .course-highlights h2 {
     font-size: 36px;
 }
 
-/* Course Highlights P */
+/* course highlights paragraph style here */
 .course-highlights h2 ~ p {
-    margin: 20px 0px 30px 0px;
+    margin: 20px 0px 40px 0px;
 }
 
-/* Highlight Grid */
+/* highlight grid style here */
 .highlight-grid {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 30px;
 }
 
-/* Highlight Card */
+/* highlight card style here */
 .highlight-card {
     display: flex;
     gap: 10px;
@@ -339,31 +341,31 @@ input {
     box-shadow: 0px 0px 8px 0px #e9e7e7;
 }
 
-/* Highlight Card P */
+/* highlight card paragraph style here */
 .highlight-card p {
     font-size: 15px;
     max-width: 220px;
     color: #43505B;
 }
 
-/* Highlight Card Div */
+/* highlight card div style here */
 .highlight-card div {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
-/* Highlight Card H3 */
+/* highlight card heading style here */
 .highlight-card h3 {
     width: 206px;
 }
 
-/* Highlight Card Img */
+/* highlight card img style here */
 .highlight-card img {
     width: 86px;
 }
 
-/* Highlights Section Button */
+/* highlights section button style here */
 .highlights-section button {
     padding: 16px 48px;
     background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
@@ -380,19 +382,19 @@ input {
 }
 
 
-/* Career Options Section */
+/* career options section style here */
 .career-options-section {
     margin-top: 40px;
 }
 
-/* Career Options */
+/* career options style here */
 .career-options {
     max-width: 1170px;
     margin: auto;
     color: #0A2134;
 }
 
-/* Career Options H2 */
+/* career options heading style here */
 .career-options h2 {
     text-align: center;
     font-size: 44px;
@@ -400,29 +402,30 @@ input {
     margin: auto;
 }
 
-/* Career Options H2 P */
+/* career options heading paragraph style here */
 .career-options h2 ~ p {
-    margin: 20px 0px 30px 0px;
+    margin: 20px 0px 40px 0px;
     text-align: center;
 }
 
-/* Career Options Grid */
+/* career options grid style here */
 .career-options-grid {
     display: flex;
     gap: 30px;
 }
 
-/* Career Option Card */
+/* career option card style here */
 .career-option-card {
     box-shadow: 0px 0px 8px 0px #e9e7e7;    
     display: flex;
     flex-direction: column;
     gap: 30px;
     padding: 30px;
+    border-radius: 8px;
     line-height: 22px;
 }
 
-/* Career Option Card Figure */
+/* career option card figure style here */
 .career-option-card figure {
     box-shadow: 0px 0px 8px 0px #e9e7e7;
     width: 60px;    
@@ -432,13 +435,13 @@ input {
     justify-content: center;
 }
 
-/* Certification Section */
+/* certification section style here */
 .certification-section {
     background-color: #F7FAFF;
     margin-top: 50px;
 }
 
-/* Certification Container */
+/* certification container style here */
 .certification-container {
     color: #0A2134;
     max-width: 1170px;
@@ -449,31 +452,31 @@ input {
     justify-content: space-around;
 }
 
-/* Certification Content H2 */
+/* certification content heading style here */
 .certification-content h2 {
     font-size: 36px;
     margin-bottom: 10px;
 }
 
-/* Certification Content H2 p */
+/* certification content heading paragraph style here */
 .certification-content h2 ~ p {
-    margin: 20px 0px 30px 0px;
+    margin: 20px 0px 40px 0px;
 }
 
-/* Certification Content P */
+/* certification content paragraph style here */
 .certification-content p {
     width: 586px;
     line-height: 27px;
 }
 
-/* Certification Benefits */
+/* certification benefits style here */
 .certification-benefits {
     display: flex;
     flex-direction: column;
     gap: 50px;
 }
 
-/* Certification Benefit Card */
+/* certification benefit card style here */
 .certification-benefit-card {
     display: flex;
     box-shadow: 0px 0px 8px 0px #e9e7e7;   
@@ -484,7 +487,7 @@ input {
     border-radius: 8px;
 }
 
-/* Certification Benefit Card Figure */
+/* certification benefit card figure style here */
 .certification-benefit-card figure {
     padding: 5px;
     background-color: #F7FAFF;
@@ -495,21 +498,21 @@ input {
     justify-content: center;
 }
 
-/* Certification Benefit Card P */
+/* certification benefit card paragraph style here */
 .certification-benefit-card p {
     width: 433px;
     margin-top: 10px;
     line-height: 24px;
 }
 
-/* Certificate Area */
+/* certificate area style here */
 .certificate-area {
     width: 300px;
     background: white;
     position: relative;
 }
 
-/* Certificate Preview */
+/* certificate preview style here */
 .certificate-preview {
     width: 500px;
     height: 720px;
@@ -518,21 +521,21 @@ input {
     position: relative;
 }
 
-/* Certificate Preview Div Img Nth-Child - Child Element */
+/* certificate preview div first img style here */
 .certificate-preview div img:nth-child(1) {
     position: absolute;
     top: 0px;
     left: 0px;
 }
 
-/* Certificate Preview Div Img Nth-Child - Child Element */
+/* certificate preview div second img style here */
 .certificate-preview div img:nth-child(2) {
     position: absolute;
     bottom: 0px;
     right: -55px;
 }
 
-/* Certificate Preview Figure */
+/* certificate preview figure style here */
 .certificate-preview figure {
     position: absolute;
     left: 30px;
@@ -542,7 +545,7 @@ input {
     background-color: white;
 }
 
-/* Certification Container Button */
+/* certification container button style here */
 .certification-container button {
     font-size: 20px;
     align-self: flex-start;
@@ -556,14 +559,14 @@ input {
     font-weight: 700;
 }
 
-/* Course Curriculum */
+/* course curriculum section style here */
 .course-curriculum {
     max-width: 1170px;
     margin: auto;
     padding: 60px 0px;
 }
 
-/* Course Curriculum H2 */
+/* course curriculum heading style here */
 .course-curriculum h2 {
     font-size: 44px;
     text-align: center;
@@ -572,21 +575,22 @@ input {
     color: #0A2134;
 }
 
-/* Course Curriculum P */
-.course-curriculum p {
+/* course curriculum paragraph style here */
+.course-curriculum h2 ~ p {
     text-align: center;
     margin: auto;
     color: #0A2134;
+    margin: 20px 0px 40px 0px;
 }
 
-/* Curriculum Tabs */
+/* curriculum tabs style here */
 .curriculum-tabs {
     margin-top: 30px;
     display: flex;
     justify-content: space-between;
 }
 
-/* Curriculum Tabs Button */
+/* curriculum tabs button style here */
 .curriculum-tabs button {
     padding: 18px 30px;
     font-size: 18px;
@@ -595,14 +599,15 @@ input {
     background: transparent;
 }
 
-/* Curriculum Tabs Button - Hover State, Focus State */
+/* curriculum tabs button - hover state, focus state style here */
 .curriculum-tabs button:hover, .curriculum-tabs button:focus {
     border-bottom: 3px solid #2699FB;
     background-color: #F2F4F7;
     color: #0A2134;
+    cursor: pointer;
 }
 
-/* Curriculum Content */
+/* curriculum content style here */
 .curriculum-content {
     margin: 30px 0px;
     padding: 30px 40px 0px 40px;
@@ -610,7 +615,7 @@ input {
     box-shadow: 0px 0px 8px 0px #e9e7e7;    
 }
 
-/* Curriculum Topic List */
+/* curriculum topic list style here */
 .curriculum-topic-list {
     height: 250px;
     display: flex;
@@ -619,7 +624,7 @@ input {
     gap: 20px;
 }
 
-/* Curriculum Topic List Div */
+/* curriculum topic list div style here */
 .curriculum-topic-list div {
     display: flex;
     gap: 10px;
@@ -629,7 +634,7 @@ input {
     color: #0A2134;
 }
 
-/* Course Curriculum Button */
+/* course curriculum button style here */
 .course-curriculum > button {
     display: flex;
     justify-self: center;
@@ -644,12 +649,12 @@ input {
     font-weight: 700;
 }
 
-/* Learning Benefits Section */
+/* learning benefits section style here */
 .learning-benefits-section {
     background-color: #F7FAFF;
 }
 
-/* Learning Benefits */
+/* learning benefits style here */
 .learning-benefits {
     padding: 60px 0px;   
     max-width: 1170px;
@@ -657,12 +662,17 @@ input {
     color: #0A2134;
 }
 
-/* Learning Benefits H2 */
+/* learning benefits heading style here */
 .learning-benefits h2 {
     font-size: 36px;
 }
 
-/* Learning Benefits Grid */
+/* learning benefits heading paragraph style here */
+.learning-benefits h2 ~ p {
+    margin: 20px 0px 40px 0px;
+}
+
+/* learning benefits grid style here */
 .learning-benefits-grid {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;     
@@ -670,7 +680,7 @@ input {
     margin: 40px 0px;
 }
 
-/* Learning Benefit Card */
+/* learning benefit card style here */
 .learning-benefit-card {
     box-shadow: 0px 0px 8px 0px #e9e7e7;      
     padding: 30px;
@@ -681,17 +691,17 @@ input {
     background-color: white;
 }
 
-/* Learning Benefit Card H4 */
+/* learning benefit card heading style here */
 .learning-benefit-card h4 {
     font-size: 20px;
 }
 
-/* Learning Benefit Card P */
+/* learning benefit card paragraph style here */
 .learning-benefit-card p {
     line-height: 26px;
 }
 
-/* Learning Benefits Button */
+/* learning benefits button style here */
 .learning-benefits button {
     padding: 16px 48px;
     border-radius: 8px;
@@ -706,7 +716,7 @@ input {
     font-weight: 700;
 }
 
-/* Student Feedback */
+/* student feedback section style here */
 .student-feedback {
     padding: 60px 0px;
     max-width: 1170px;
@@ -714,7 +724,7 @@ input {
     color: #0A2134;
 }
 
-/* Student Feedback H2 */
+/* student feedback heading style here */
 .student-feedback h2 {
     margin: auto;
     text-align: center;
@@ -722,12 +732,13 @@ input {
     width: 461px;
 }
 
-/* Student Feedback P */
+/* student feedback paragraph style here */
 .student-feedback > p {
     text-align: center;
+    margin: 20px 0px 40px 0px;
 }
 
-/* Feedback Grid */
+/* feedback grid style here */
 .feedback-grid {
     display: grid;
     grid-template-columns: 570px 570px;
@@ -736,21 +747,21 @@ input {
     border-radius: 8px;
 }
 
-/* Feedback Testimonial */
+/* feedback testimonial style here */
 .feedback-testimonial {
     box-shadow: 0px 0px 8px 0px #e9e7e7;      
     padding: 30px;
     border-radius: 8px;
 }
 
-/* Feedback Testimonial P */
+/* feedback testimonial paragraph style here */
 .feedback-testimonial p {
     font-size: 18px;
     line-height: 30px;
     width: 480px;
 }
 
-/* Feedback Author */
+/* feedback author style here */
 .feedback-author {
     display: flex;
     align-items: center;
@@ -758,17 +769,18 @@ input {
     margin-bottom: 20px;
 }
 
-/* Feedback Author H4 */
+/* feedback author heading style here */
 .feedback-author h4 {
     font-size: 20px;
 }
 
-/* Feedback Author P */
-.feedback-author p {
+/* feedback author paragraph style here */
+.feedback-author > p {
+    margin: 20px 0px 40px 0px;
     font-size: 15px;
 }
 
-/* Course Cta Banner */
+/* course cta banner style here */
 .course-cta-banner {
     background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
     color: white;
@@ -779,14 +791,14 @@ input {
 
 }
 
-/* Course Cta Banner Figure Img Nth-Child - Child Element */
+/* course cta banner figure first img style here */
 .course-cta-banner figure img:nth-child(1) {
     position: absolute;
     top: 0px;
     left: 0px;
 }
 
-/* Course Cta Banner Figure Img Nth-Child - Child Element */
+/* course cta banner figure second img style here */
 .course-cta-banner figure img:nth-child(2) {
     position: absolute;
     bottom: 0px;
@@ -794,19 +806,19 @@ input {
     height: 351px;
 }
 
-/* Course Cta Banner H2 */
+/* course cta banner heading style here */
 .course-cta-banner h2 {
     width: 535px;
     margin-bottom: 10px;
 }
 
-/* Course Cta Banner P */
+/* course cta banner paragraph style here */
 .course-cta-banner p {
     margin: auto;
     width: 536px;
 }
 
-/* Course Cta Banner Button */
+/* course cta banner button style here */
 .course-cta-banner button {
     padding: 16px 48px;
     background-color: #FFFFFF;
@@ -819,12 +831,12 @@ input {
     color: #0A2134;
 }
 
-/* Faq Section */
+/* faq section style here */
 .faq-section {
     background-color: #F7FAFF;
 }
 
-/* Course Faqs */
+/* course faqs style here */
 .course-faqs {
     padding: 60px 0px 40px 0px;
     max-width: 1170px;
@@ -832,7 +844,7 @@ input {
     color: #0A2134;
 }
 
-/* Course Faqs H2 */
+/* course faqs heading style here */
 .course-faqs h2 {
     font-size: 44px;
     text-align: center;
@@ -840,12 +852,13 @@ input {
     margin: auto;
 }
 
-/* Course Faqs P */
+/* course faqs paragraph style here */
 .course-faqs > p {
     text-align: center;
+    margin: 20px 0px 40px 0px;
 }
 
-/* Faq List */
+/* faq list style here */
 .faq-list {
     display: flex;
     flex-direction: column;
@@ -853,7 +866,7 @@ input {
     margin: 50px 0px;
 }
 
-/* Faq Item */
+/* faq item style here */
 .faq-item {
     box-shadow: 0px 1px 2px 0px #1018280D;
     border: 1px solid #F2F4F7;
@@ -861,28 +874,28 @@ input {
     padding: 15px 20px;
     width: 770px;
     margin: auto;
-    
+    border-radius: 8px;
 }
 
-/* Faq Item Div */
+/* faq item div style here */
 .faq-item div {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-/* Faq Item H4 */
+/* faq item heading style here */
 .faq-item h4 {
-    font-size: 18px;
+    font-size: 20px;
 }
 
-/* Faq Item P */
+/* faq item paragraph style here */
 .faq-item p {
     margin: 20px 0px;
     display: none;
 }
 
-/* Faq Item Button - Before Pseudo Element */
+/* faq item button - before pseudo element style here */
 .faq-item button::before {
     content: '+';
     font-size: 30px;
@@ -890,30 +903,30 @@ input {
     
 }
 
-/* Faq Item Button */
+/* faq item buttons tyle here */
 .faq-item button {
     background: transparent;
     border: none;
 }
 
-/* Faq Item Button - Before Pseudo Element, Focus State */
+/* faq item button - before pseudo element, focus state style here */
 .faq-item button:focus::before {
     content: '-';
     font-size: 35px;
     color: #2699FB;
 }
 
-/* Faq Item P - Focus State, Focus Within State */
+/* faq item paragraph - focus state, focus within state style here */
 .faq-item:focus-within p {
     display: block;
 }
 
-/* Faq Item H4 - Focus State, Focus Within State */
+/* faq item heading - focus state, focus within state style here */
 .faq-item:focus-within h4 {
      color: #2699FB;
 }
 
-/* Faq Item - Focus State, Focus Within State */
+/* faq item - focus state, focus within state style here */
 .faq-item:focus-within {
     border: 1px solid transparent;
     background:
@@ -922,7 +935,7 @@ input {
     border-radius: 8px;
 }
 
-/* Course Faqs Button */
+/* course faqs button style here */
 .course-faqs > button{
     padding: 16px 48px;
     display: flex;
@@ -935,4 +948,64 @@ input {
     box-shadow: 0px 4px 14px 2px #2699FB61;
     font-size: 20px;
     font-weight: 700;    
+}
+
+/* top company section style here */
+.top-company {
+    padding: 40px 0px 0px 0px;
+    max-width: 1170px;
+    margin: auto;
+}
+
+/* top company heading style here */
+.top-company h2 {
+    text-align: center;
+    font-size: 36px;
+}
+
+/* top company figure style here */
+.top-company figure {
+    margin: 30px auto;
+    text-align: center;
+}
+
+/* footer style here */
+footer {
+    background-color: #0A2540;
+    width: 100%;
+    color: white;
+}
+
+/* footer section style here */
+.footer-section {
+    padding: 40px 0px 40px 0px;
+    max-width: 1170px;
+    display: flex;
+    line-height: 24px;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+}
+
+/* footer section paragraph style here */
+.footer-section p {
+    width: 622px;
+    text-align: center;
+}
+
+/* footer horizontial row style here */
+footer hr {
+    opacity: 0.3;
+}
+
+/* footer span text style here */
+footer span {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* footer link style here */
+footer a {
+    color: white;
 }
